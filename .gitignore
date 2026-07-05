@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+.agents/
+.idea/
+.pnpm-store/
+dist/
+web-build/
+*.log
+*.tsbuildinfo

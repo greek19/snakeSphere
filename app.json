@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Orb Cannon Trails",
+    "slug": "orb-cannon-trails",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#151819"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.greco.orbcannontrails"
+    },
+    "android": {
+      "package": "com.greco.orbcannontrails"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "local-prototype"
+      }
+    }
+  }
+}
